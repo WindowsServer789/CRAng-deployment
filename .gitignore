@@ -1,0 +1,9 @@
+# Build output only. Nothing here is written by hand.
+.env
+*.log
+*.map
+node_modules/
+# Files Plesk / Windows may add on the server.
+logs/
+Thumbs.db
+Desktop.ini

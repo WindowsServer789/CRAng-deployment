@@ -1,0 +1,1 @@
+This repository is for the deployment of Angular to server . it'll contain only the build file so that we can push it from here and pull it on the server.
